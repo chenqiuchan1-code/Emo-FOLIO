@@ -1,0 +1,261 @@
+{
+  "book_id": "book_32",
+  "title": "Little Tree",
+  "picture_dir": "../images/book_32",
+  "pages": [
+    {
+      "page": 1,
+      "text": "A happy little tree lived at the edge of the forest. Every day her friend Amanda came to play. Little Tree rustled her leaves and sang to Amanda, and Amanda told her stories of adventures in faraway fields.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "One day, while Amanda and Little Tree were talking, dark clouds suddenly filled the sky and a strong wind blew up. Amanda ran deep into the forest for shelter. But Little Tree had to stay where she was. The wind blew and blew all night, tossing her branches from side to side, back and forth, up and down.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "The next morning the wind died down. Amanda ran back to see how Little Tree had weathered the storm. She looked different. Many of her branches hung broken and most of her leaves had blown away. Amanda rushed to help.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "She called two tree doctors—one called Mrs. Imagination, and the other Mr. Treatment. Mr. Treatment gently tapped Little Tree’s roots and then ran his fingers over her bark. He said, “Oh, your bark is feeling warm, but your roots are very strong.”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 5,
+      "text": "Then he climbed a ladder and carefully examined each branch, moving it gently. Mrs. Imagination pressed her ear against Little Tree’s trunk and listened. “Hmm, your heart is beating nice and strong!”",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“Let’s first give you some herbal tea to bring down your fever,” said Mr. Treatment. “But to truly heal you, we’ll need to fix your broken branches, cutting off any that can’t be repaired. We’ll also cover the wounds with soft leaves until they heal.”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "“I’m afraid,” Little Tree whispered. “It’s okay, we’ll help you,” Mrs. Imagination said.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“Amanda, please stay right next to Little Tree so she knows you’re beside her,” Mrs. Imagination said. “Little Tree, imagine a cloud in your heart. If that cloud represents a feeling of fear, what does it look like? Pay attention to its color and shape, okay?” Little Tree focused and thought deeply, while Amanda stayed right next to her. After a while, Little Tree said, “I saw it.”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“Very good,” said Mrs. Imagination, “Now imagine how the cloud might look if you felt a little better. What color and shape would it be?” Little Tree thought and thought, and then she said, “Blue—just like the sky, so blue, with soft, fluffy clouds floating above, like little animals.” “Very good. Now picture that scene, and slowly take a deep breath. Then imagine this beautiful sky spinning in and being drawn into your trunk and branches. That’s the Magic Happy Breathing Method.”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 10,
+      "text": "When Little Tree calmed down, Mr. Treatment gave her a special medicine that made her feel so comfortable she wanted to go to sleep. Mrs. Imagination told her to remember to do the Magic Happy Breathing every day. Amanda stayed by her side. Then, Mr. Treatment carefully cut off the broken branch and covered the wound with soft white leaves.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 11,
+      "text": "For days and nights Amanda told Little Tree stories. She kept talking whether her friend was awake or asleep. Everyone in the forest knew good things could happen while you slept and dreamed sweet dreams. Little Tree grew stronger every day.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 12,
+      "text": "But Little Tree was still sad. She missed the branches she had lost. Sometimes she even felt as though they were still there. “Why did my branches break?” she asked. “Did I do something wrong?” “You’re a very good little tree. It wasn’t your fault,” said Mr. Treatment. Mrs. Imagination shook her head. “Little Tree, I don’t know why. We still don’t have the answer. I only know you have strong roots and a brave heart. One day you’ll discover what makes you special.” Little Tree wondered what that could be.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "sadness",
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "After a few more days, Mr. Treatment said, “Today we’ll take off the leaf band. Now you can see how you’ve changed.” “You’ll see your body has changed,” said Mrs. Imagination, “but most important, you have to bravely accept how you look now.”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness+",
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "When Little Tree saw her reflection in the pond, she didn’t recognize herself at all. She cried, because she was only looking for the lost branches. “Little Tree, look deep into the pond,” said Mrs. Imagination softly. Little Tree tried her best to look deep into the pond. She saw her strong trunk, her deep roots holding fast to the earth, and a beautiful heart.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“Will my branches grow back?” Little Tree asked. Mrs. Imagination said, “No, they can’t.” “But, Little Tree, did you see the branches still left on you? These branches are strong and will grow pretty leaves and beautiful flowers. These flowers will later turn into sweet fruit. When that happens, you can share your fruit with all your friends in the forest.” Little Tree imagined a happy future and happily shook her leaves. She thought, maybe that’s what Mrs. Imagination meant when she said, “You’ll discover what makes you special.”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Not long after, everyone in the forest happily heard Little Tree’s songs and laughter again. Especially Amanda, who felt truly proud to have a brave and special friend like Little Tree.",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 4,
+      "end_page": 11,
+      "intent": "soothing"
+    },
+    {
+      "start_page": 12,
+      "end_page": 16,
+      "intent": "educational inspiration"
+    }
+  ]
+}

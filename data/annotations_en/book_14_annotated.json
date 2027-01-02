@@ -1,0 +1,310 @@
+{
+  "book_id": "book_14",
+  "title": "It’s All Right. You Didn’t Mean To",
+  "picture_dir": "../images/book_14",
+  "pages": [
+    {
+      "page": 1,
+      "text": "What could they play today? The three friends wondered as they walked. “Let’s build a house in the woods,” suggested Xiaomi. “Fishing’s more fun!” said Buqi. He’d just bought a new fishing rod yesterday.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“Let’s slide down the grass. It’s just like skiing. It’s so much fun!” Adi ran up a grassy hill. “Off I go!” In a flash he was down again, faster than a bunny.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Xiaomi and Buqi couldn’t wait to try. Xiaomi spread her arms to fly like a bird. Buqi followed close behind. Before he could decide what to do, off he slid, all by himself.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Bump, bump, BUMP! Buqi knocked Xiaomi over.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“Waaaah!” Xiaomi burst into tears. Buqi rushed to help her up. “Xiaomi, did you hurt yourself?” But Xiaomi squeezed her eyes shut and cried louder and louder. Adi stood beside her. He wouldn’t speak to Buqi either.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 6,
+      "text": "It seemed so unfair. “I didn’t mean to! Why won’t anybody talk to me?” Buqi left his friends and stormed home.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 7,
+      "text": "He hid in his little wardrobe. The more he thought about it, the angrier he got. Then he began to worry. “What if Xiaomi tells Mom? They’ll all blame me…”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "anger+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“What’s wrong, sweetheart?” asked Mom. “I knocked Xiaomi over,” Buqi sobbed. “Now nobody will talk to me.” Mom picked him up and said quite seriously, “If you tell Xiaomi you’re sorry, she’ll forgive you.” “Really, Mom?”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“Of course!” Mom handed him a bag of crunchy cookies. “Would you like to take these to Xiaomi?” “Yes!” Buqi tucked the cookies in his little bag and set off happily.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Buqi ran back to the grassy hill. Xiaomi and Adi were still playing there.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 11,
+      "text": "But he felt too shy to go over. He hid behind a tree. Then he heard Xiaomi say, “Adi, let’s make a train. It’ll be such fun!”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Xiaomi and Adi held on to each other and whizzed downhill… Oh! The train tipped over and Xiaomi knocked Adi down!",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“I’m sorry,” said Xiaomi, helping Adi up with a sheepish look. “I didn’t mean to.” “It’s all right,” Adi smiled. “It really didn’t hurt a bit.”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "Xiaomi remembered how angry she’d been with Buqi just a little while ago. “Buqi didn’t mean to either.”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "She decided to find him and make up. But where was Buqi? Now she was really worried!",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Look, there he was! Xiaomi spotted a familiar shape behind the tree.",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 17,
+      "text": "She ran over and took his hand. “Buqi, I… I know you didn’t mean to!” All Buqi’s hurt feelings vanished. “I’m sorry, Xiaomi. It was my fault. Will you still play with me?” “We’re still best friends!” called Adi.",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 18,
+      "text": "Soon all three friends were happily playing together again.",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 19,
+      "text": "When they were tired, they lay down on the grass to rest. Whose tummy was rumbling? “Gurgle, gurrrgle…” Whose tummy was rumbling? “Gurgle, gurrrgle…” “Gurgle, gurrrgle…”",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 20,
+      "text": "They were all hungry! Buqi remembered Mom’s cookies. But when he opened the bag, they’d all turned to crumbs… Never mind! The three friends enjoyed every last crumb.",
+      "image": "20.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 4,
+      "end_page": 7,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 8,
+      "end_page": 9,
+      "intent": "soothing"
+    },
+    {
+      "start_page": 10,
+      "end_page": 17,
+      "intent": "educational inspiration"
+    },
+    {
+      "start_page": 18,
+      "end_page": 20,
+      "intent": "amusing"
+    }
+  ]
+}

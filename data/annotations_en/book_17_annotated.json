@@ -1,0 +1,306 @@
+{
+  "book_id": "book_17",
+  "title": "I Can Beat the Big Monster",
+  "picture_dir": "../images/book_17",
+  "pages": [
+    {
+      "page": 1,
+      "text": "“Dad, I saw a big monster in my storybook. I’m not one bit afraid of it!” Buqi ran up to Dad, hugging Bobo Bear. “But Bobo’s a little scared. He wants to sleep with you.”",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“Oh, Bobo’s a brave little bear,” Dad said with a smile, patting Buqi’s shoulder. “He’s just as brave as you. Brave children can beat big monsters.”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "“Of course! Bobo’s as brave as I am. He can beat that monster.” Buqi pulled Bobo up onto the bed and climbed in proudly. “And if it comes, I can beat it with my magic golden staff!”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Dad switched off the light and left. Buqi’s room was very dark. Soon strange noises filled the darkness… Buqi hid under the covers and squeezed Bobo tight. “Don’t be scared, Bobo. The monster will go away soon.”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+",
+          "curiosity+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 5,
+      "text": "But the noises came closer and closer. Buqi grew more and more scared. Then he remembered Dad’s words. Brave children can beat big monsters.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Buqi gathered his courage. “One, two, three, four, FIVE!” On five he flung off the covers and switched on the light…",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "There stood a big, long-eared monster, smack-smacking its lips over a lollipop! “I’m not afraid of you! My golden staff is the most powerful thing there is!” Buqi raised it high. “My magic is even stronger!” shouted the monster, sticking up its ears.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "anger",
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“My staff can stretch way out. Can you do that?” Buqi challenged. “Ha! That’s easy!” The monster proudly pulled and pulled at its ears until they were even longer than Buqi’s staff.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+",
+          "surprise+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“My staff can get very short too. Can you?” asked Buqi. “Of course! I’m the greatest. I can do anything!” The monster bent over, grabbed its head and squeezed. Smaller and shorter it grew… until it was shorter than Buqi’s staff.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 10,
+      "text": "The monster looked so short and round and pleased with itself that Buqi had an idea. “Can you get even smaller and squeeze into my piggy bank?” “I can, I can! Watch me!” In it scrambled.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 11,
+      "text": "It wriggled and squeezed… until half its plump, round body was inside. But the piggy bank was too small. It couldn’t squeeze any farther in. Worse still, it couldn’t get out!",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 12,
+      "text": "“I don’t want to play anymore! Pull me out, please…” The monster was almost in tears. “But you’re a big monster who scares people. I’m not helping you!” Buqi waved his hands.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“I’m not a scary monster. I’m lovable Hualulu! Everybody likes being my friend.” Hualulu looked pleadingly at Buqi. “Will you be my friend too? I know lots of magic.”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 14,
+      "text": "Be friends with a monster? Buqi had never even thought of it. But Hualulu looked so miserable that he hesitated. “If… if we’re friends, will you still… scare me?” “No, no, never again!” promised Hualulu. “Let’s pinky swear!”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "After their pinky promise, Buqi felt much better. He picked up his beloved piggy bank and smashed it down hard…",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Bang, bang, bang! Hualulu bounced like a ball off the floor, the door, the table…",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 17,
+      "text": "“Ha ha! What fun!” Hualulu jumped up happily. “I’m not done yet. Let’s play some more!”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 18,
+      "text": "When they were tired out, Buqi and Hualulu fell fast asleep and slept soundly. A big monster wasn’t scary at all!",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "soothing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 4,
+      "end_page": 5,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 6,
+      "end_page": 9,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 10,
+      "end_page": 12,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 13,
+      "end_page": 17,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 18,
+      "end_page": 18,
+      "intent": "soothing"
+    }
+  ]
+}

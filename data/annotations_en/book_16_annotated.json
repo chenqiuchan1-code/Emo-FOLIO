@@ -1,0 +1,217 @@
+{
+  "book_id": "book_16",
+  "title": "Oh No! The Clouds Are Falling!",
+  "picture_dir": "../images/book_16",
+  "pages": [
+    {
+      "page": 1,
+      "text": "What a lovely day! Buqi was happily kicking his soccer ball when he heard thundering footsteps. Elephant came rushing up in a panic. “Oh no! The clouds are falling!”",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“The clouds are falling?” Buqi gasped. Just then two bunnies came racing up like the wind. “Oh no, oh no! The clouds are falling!”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Next came three little ants, stumbling over their own feet. “Oh no, oh no, oh no! The clouds are falling!”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+",
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Buqi looked up. “The clouds are floating along just fine. They’re not falling.” “But that one’s so big and thick, it’ll fall any minute!” A bunny covered its head. “Don’t worry. Clouds are soft and fluffy. Even if one falls, it won’t hurt your head. We could make a great big puff of cotton candy out of it!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear-",
+          "curiosity="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“Cloud cotton candy?!” Their eyes opened wide. They’d never tasted that! “It must be the biggest, tastiest cotton candy in the world,” sighed a bunny happily. “And one bite will send you floating up like a cloud!” Buqi held his head high. “Who wants to fly up with me?”",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“Could I slide down a rainbow?” Elephant curled his trunk. “Could I hear the moon tell stories?” A bunny pricked up its long ears. “Could I dance with the stars?” An ant stood on tiptoe. “Of course!” said Buqi proudly. “There are more fun things to do up there than you can imagine!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Elephant, the bunnies and the ants were thrilled. “Why worry about falling clouds? It’ll be fun!” They couldn’t wait. They ran to the highest spot in the meadow and shouted, “Clouds, clouds, come on down!” Sure enough, big white clouds came drifting slowly toward them.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "surprise+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 8,
+      "text": "But they waited and waited, and not one cloud came tumbling down…",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "surprise-",
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 9,
+      "text": "So clouds didn’t fall out of the sky after all. The friends sat on the grass with drooping heads. “Oh, I’ll never slide down a rainbow.” “I’ll never hear the moon tell stories.” “And I’ll never dance with the stars.” Nothing could be more disappointing!",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“It’s all right if the clouds don’t fall,” Buqi called out to cheer them up. “Maybe they can do something else for us.” Elephant shook the sweat off his trunk. “Can they cool us down? It’s terribly hot!”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "sadness",
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 11,
+      "text": "“Of course! Come on, let’s find somewhere cool.” Buqi hurried off with his friends… and soon they did find a cool spot! “Why, a cloud is shading us from the sun!” cried Elephant in surprise. “Clouds really can help us!” cheered a bunny.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 12,
+      "text": "“Good thing the clouds didn’t fall. Imagine the trouble we’d be in if we’d eaten them!”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 4,
+      "end_page": 6,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 7,
+      "end_page": 8,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 9,
+      "end_page": 12,
+      "intent": "educational inspiration"
+    }
+  ]
+}

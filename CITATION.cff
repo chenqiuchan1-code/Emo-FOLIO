@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Emo-FOLIO and MOSAIC"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Qiuchan
+  - family-names: Xie
+    given-names: Weikang
+  - family-names: Han
+    given-names: Menglu
+  - family-names: Yang
+    given-names: Honglong
+  - family-names: Leng
+    given-names: Ziyi
+  - family-names: Cai
+    given-names: Xinyuan
+repository-code: "https://github.com/chenqiuchan1-code/Emo-FOLIO"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Towards Multi-Image Narrative Understanding: Connecting Emotion Dynamics and Narrative Organization"
+  authors:
+    - family-names: Chen
+      given-names: Qiuchan
+    - family-names: Xie
+      given-names: Weikang
+    - family-names: Han
+      given-names: Menglu
+    - family-names: Yang
+      given-names: Honglong
+    - family-names: Leng
+      given-names: Ziyi
+    - family-names: Cai
+      given-names: Xinyuan

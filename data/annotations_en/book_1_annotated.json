@@ -1,0 +1,356 @@
+{
+  "book_id": "book_1",
+  "title": "I’ve Got My Mouth Back!",
+  "picture_dir": "../images/book_1",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Out for a walk, Momo met Buqi hurrying along. “Where are you off to, Buqi?” “To see a meteor shower,” Buqi whispered mysteriously. “Is that when it rains rocks?” Buqi nodded. “When a shooting star goes by, you can wish for anything you like.”",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise",
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“Will you take me with you?” Buqi thought it over and finally said yes.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "They walked and walked until they reached the highest spot in a clearing. Buqi lay down, worn out. Momo was dripping with sweat too, but he watched the sky without blinking. He waited and waited…",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "At last the first shooting star streaked across the sky. Momo blurted out, “I wish it would rain heaps and heaps of candy, chips, cake and ice cream, and lots of things I’ve never tasted before…”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "It really did start raining treats! There were all kinds, even some he couldn’t name. Momo was over the moon.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity-"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "He carried the treats home on his back, filled his house to the brim and settled down to a glorious feast. Before long, though, something bothered him. “If only my mouth were a little bigger!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "sadness",
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Momo stuffed two fried chicken drumsticks into his mouth. And his mouth really did grow!",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“If my mouth were just a little bigger still, I could eat even more!”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 9,
+      "text": "Momo stuffed in four ice cream cones. Sure enough, his mouth grew again. What a funny feeling! He tossed his head from side to side, very pleased with himself.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Suddenly Momo caught sight of a strange figure in the mirror. Who was that? Could it be ME?",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity",
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "“Will my friends laugh at me?” All the fun went out of it. Momo felt miserable.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "“What if Mom and Dad don’t recognize me?” Little by little, he began to feel very frightened.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness+",
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“I want to be me again!” Momo squeezed his mouth as hard as he could with both hands. His great big mouth shrank!",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "sadness",
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 14,
+      "text": "But as soon as he let go, back it came.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "anger",
+          "sadness"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“Never mind. I’ve got other ideas!” He squeezed as he jumped, he squeezed lying down, he even squeezed upside down. Ten minutes passed… fifteen minutes… “Ha! That should do it.”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 16,
+      "text": "But the moment he let go, back came that enormous mouth. Who could help him? Adi? Buqi? Yes, Buqi!",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness",
+          "anger",
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 17,
+      "text": "“Momo, how did your mouth get so big?” gasped Buqi. “Did a bee sting you? Did a bird peck you?”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "sadness=",
+          "fear-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 18,
+      "text": "Momo hung his head in shame and didn’t say a word. One look at that round tummy and Buqi understood. “But there’s nothing I can do for Momo,” thought Buqi. “Or perhaps there is.”",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 19,
+      "text": "A shooting star flashed across the sky. Buqi quietly made a wish.",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity",
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 20,
+      "text": "“I’ve got my mouth back! I’ve got my mouth back!” Momo turned somersaults and danced for joy.",
+      "image": "20.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness="
+        ],
+        "intent_tag": "encouraging"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 4,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 5,
+      "end_page": 9,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 10,
+      "end_page": 16,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 17,
+      "end_page": 19,
+      "intent": "soothing"
+    },
+    {
+      "start_page": 20,
+      "end_page": 20,
+      "intent": "encouraging"
+    }
+  ]
+}

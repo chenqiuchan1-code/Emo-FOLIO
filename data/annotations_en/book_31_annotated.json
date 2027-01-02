@@ -1,0 +1,286 @@
+{
+  "book_id": "book_31",
+  "title": "Little Snail Isn’t Afraid of Anything",
+  "picture_dir": "../images/book_31",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Berlingo the little snail was tired of being called “my little pea.” It made him feel like a poor little thing without a thought in his head. In fact, his aunt in Burgundy was always telling him to fill his head with knowledge. And what a clever head he had! He knew everything from apricots to Romanesco cauliflower.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "One day, out for a stroll on a lettuce leaf, Berlingo suddenly found himself sailing through the air. He landed in a basket. He wanted to shout, “Help!”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Then he was shut inside a truck, buried under a heap of vegetables. As the truck jolted along, the little snail thought anxiously, “What a disaster! How will I ever get out?”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Where had he ended up? There was a great racket overhead and some funny big umbrellas. “Am I at the beach? No, there’s far too much food! It looks more like a market stall, just like the ones in Grandpa Graybeard’s book.” At the sight of all those goodies his tummy rumbled and grumbled. “Well, I’ll try this furry fruit. I’ve never tasted one before!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "Just as he was about to bite into the enormous “kiwi,” it moved. Berlingo couldn’t believe his eyes. That was no kiwi! A huge dog stood barking at him. The “kiwi” was the dog’s furry face! “Why are you yelling?” asked Berlingo. “I haven’t hurt you!” “Well… no, you haven’t,” said the dog in a tiny voice. “But I’m a little scared of you.”",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“I’m Moléton and I’ve got great big teeth!” the dog added, trying to frighten the snail. “Well, I haven’t got any teeth!” Berlingo assured him. “Can you sting?” asked Moléton. “Of course not! I’m a snail. I’m soft all over!” said Berlingo proudly. Moléton explained that a little bug had once stung him. One paw had been swollen ever since.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 7,
+      "text": "“Don’t worry. I can fix that!” Berlingo declared. Grandpa Graybeard had taught him how to treat insect stings. The little snail scratched his head, tilted it one way, tilted it the other and swayed back and forth, thinking hard.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Moléton was puzzled by all these funny movements. He wondered if the snail had lice…",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“What do you rub on a little sore spot?” Berlingo tapped his shell anxiously. “Got it! My feelers tell me it’s a green onion!” At once he rubbed a green onion back and forth over Moléton’s paw… Suddenly the dog leaped up for joy.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“Berlingo, you’re a genius! It doesn’t hurt anymore! How can I thank you? What would you like?” “Could you show me around the city?” asked Berlingo eagerly. The friends wandered down streets and alleys. What amazing signs! Berlingo was enchanted by the shops, the dazzling lights and all the strange, delicious smells tickling his nose.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 11,
+      "text": "They entered a park on the corner. “These trees are just like the ones back home!” cried Berlingo. Something odd caught his eye. Before he could explore it properly, he went sliding down. “It’s a slide!” laughed Moléton. “I’ll ask Grandpa Graybeard to build one too!” cried Berlingo in delight.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Off they went again! Suddenly a shop caught Berlingo’s eye. “Stop! This looks just like Grandpa Graybeard’s house, only with even more books!” “It’s a bookstore,” explained Moléton. The little snail couldn’t resist going in and opening a book.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Suddenly Berlingo felt a rush of air. He ducked into his shell just in time. A long, sharp claw sliced through the air! A cat stretching out on the book had mistaken him for a toy. Luckily Moléton caught Berlingo before he fell and whisked him out of danger…",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+",
+          "curiosity="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“All this adventure makes me thirsty,” said Moléton. “Let’s get a drink!” He took Berlingo to a fountain in a little garden beside a house. As Berlingo bent down to drink, a sudden rumble sent him tumbling into the water. Moléton quickly fished him out. A passing streetcar could be quite a danger to a tiny snail!",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "surprise-",
+          "calmness="
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "The city was full of surprises and dangers. Thank goodness Moléton was there. In the end, even though Berlingo wasn’t afraid of anything, he was very glad his new friend took him home.",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Everyone was relieved to see the little snail home safe and sound. There were introductions and hugs. The friends told their adventure from beginning to end, but nobody seemed fond of their special “green onion blossom” perfume. Grandpa Graybeard had just the answer. A water lily bubble bath with their friends in the pond. What could be better?",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 17,
+      "text": "Berlingo might be barely bigger than a pea, but what a head full of wonderful things he had! Now there was no hurry to set off on another adventure or to learn something new. After all, a snail can take things slowly!",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy-",
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 4,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 5,
+      "end_page": 9,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 10,
+      "end_page": 14,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 15,
+      "end_page": 17,
+      "intent": "educational inspiration"
+    }
+  ]
+}

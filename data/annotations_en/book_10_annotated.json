@@ -1,0 +1,301 @@
+{
+  "book_id": "book_10",
+  "title": "I Don’t Want to Be a Little Monster!",
+  "picture_dir": "../images/book_10",
+  "pages": [
+    {
+      "page": 1,
+      "text": "You know Adi, don’t you? Clever, lovable Adi! But don’t imagine he’s always clever and lovable. Sometimes he turns into a fierce, ugly little monster!",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Look! Buqi has just finished watering the flowers. Adi sees him and shouts, “I want to water the flowers too!”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 3,
+      "text": "“Adi, the flowers have had plenty to drink. They don’t need any more.” “No, no! I want to water them!” Adi grabs the hose. Splash! Now he’s a little monster, a fierce, ugly little monster! And he hasn’t the faintest idea.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "anger"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Look! Xiaomi is on the swing. Adi races over. “I want a turn too!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“Adi, there’s another swing right here. You can use that one.” “No, no! I want this one!” Adi pulls Xiaomi off and sits down, looking very pleased with himself. Once again he’s a fierce, ugly little monster. And he still hasn’t the faintest idea.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 6,
+      "text": "But his friends know his secret. Nobody wants to play with a fierce, ugly little monster. Adi gets angry. “Hmph! Grandpa Wizard will play with me!” Off he stomps to Grandpa Wizard’s house.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "sadness",
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "anger+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Oh! Grandpa Wizard is out. He’s left Adi a note asking him to wait outside. “No, no! I won’t wait! I’m going in!” BANG! Adi pushes the door open.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "anger-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Ha! Look at all the wonderful things inside! A talking hat, a singing teapot, boots that climb walls and a big flying pipe… Adi can play to his heart’s content!",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "He’s just flown up to the roof on the pipe when something catches his eye. A great big gleaming bell! “It’ll be even more fun if I take that bell down.” He’s delighted with his idea, but the magic hat hops over in a panic. “Don’t touch it! If you take it down, there’ll be terrible trouble!” “No, no! I want to…”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Ding, ding, ding! Dong, dong, dong! Bang, bang, bang! The moment Adi touches the bell, it makes such a tremendous noise that the whole house shakes and shakes.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Everything in the house comes chasing after him in a fury. Adi is terrified. He runs for his life…",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "anger",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Luckily Grandpa Wizard arrives just in time to rescue him. But he’s angry. “Adi, you’re so determined to have your own way, you’ve turned into a stubborn little monster!”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear-",
+          "anger+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Frightened, Adi runs to the river. “Oh no! I really am a little monster!”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness",
+          "anger",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear+",
+          "anger+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“Boo-hoo! I don’t want to be a little monster!” Adi sobs. Grandpa Wizard comforts him. “There may be a way to change you back.” “Really? Tell me, Grandpa, quick!” “Try listening to reason. You might turn back into yourself.”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "sadness+",
+          "fear-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“Listen to reason?” As Adi wonders how, along comes Momo with a fishing rod over his shoulder.",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "“Momo, let me play with your fishing rod.” “But I still have to catch a big fish for my kitten.” “No, no! I want…” Halfway through, Adi remembers something. “All right. I’ll wait until you’ve caught your fish.”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 17,
+      "text": "As soon as he says it, he’s halfway back to being himself! “Listening to reason really works!” Adi is thrilled. Then he hears happy laughter up ahead. It’s Xiaoai, reading a storybook.",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 18,
+      "text": "“Xiaoai, can I borrow your book?” “I haven’t finished it yet. Can I lend it to you when I’m done?” “Yes, I’ll wait until you’ve finished.” Just then Grandpa Wizard appears with a great big smile. And look at Adi! He’s himself again!",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 5,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 6,
+      "end_page": 11,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 12,
+      "end_page": 15,
+      "intent": "educational inspiration"
+    },
+    {
+      "start_page": 16,
+      "end_page": 18,
+      "intent": "encouraging"
+    }
+  ]
+}

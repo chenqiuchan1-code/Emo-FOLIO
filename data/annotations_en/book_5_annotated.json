@@ -1,0 +1,267 @@
+{
+  "book_id": "book_5",
+  "title": "Taking Little Star Home",
+  "picture_dir": "../images/book_5",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Buqi and his friends were counting stars in the grass. “One, two, three…” Suddenly a silver streak shot past, like a brushful of glitter across the dark sky. “A shooting star!”",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Farther and farther it flew, lower and lower. Then, WHOOSH! It fell straight down. The friends ran over.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Little Star lay quietly in the grass, so tiny and thin, flickering on and off. What a sorry sight!",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "“How pretty! I want to take it home.” “I love shooting stars best. It should be mine!” “I want it too!” Xiaomi, Adi and Momo began to squabble. “No!” Buqi waved his hands. “Little Star is lost. We should take it back to the sky. Mother Moon will be so sad if she can’t find it.”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“But how can Little Star get back?” Buqi blinked a few times and soon had an idea.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“Follow me, everyone! Let’s take Little Star home together!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Buqi led them along the foot of the mountain. It was pitch-dark. The wind rustled through the trees all around them. It sounded scary. “Buqi,” whispered Momo, “what if a monster comes to eat us?”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“Don’t worry! If a monster comes, we’ll climb on its back, grab its hair and make it fly us up into the sky. Then Little Star can go home!”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "He pointed up and said softly, “Look, Mother Moon is out. She’s sure to keep us safe too.”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Buqi led the way up the mountain until the path forked. “So many paths! Which way do we go?” Everyone was puzzled.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Buqi looked up at the sky…",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 12,
+      "text": "“Let’s follow Mother Moon and take the little path on the right!” said Buqi happily. “Little Star must live that way.”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "curiosity-"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Soon Buqi and his friends reached the top. The sky hung so low! There were stars everywhere, so close you could almost touch them. Little Star would soon be home.",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 14,
+      "text": "The friends tried one thing after another. Each time they fell just a little short.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“What shall we do? How will Little Star get home?” Everyone was worried. But Buqi gave a mysterious smile. “Don’t worry. I know what to do!”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 16,
+      "text": "He carried Little Star to the river and set it on the shimmering silver water. Slowly it drifted away on the rippling current. “From here Little Star can float all the way to the Silver River in the sky, the Milky Way. Soon it’ll be home with Mother Moon!”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 17,
+      "text": "“Hooray! Little Star is finally going home!”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 6,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 7,
+      "end_page": 9,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 10,
+      "end_page": 13,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 14,
+      "end_page": 17,
+      "intent": "amusing"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "book_id": "book_27",
+  "title": "Little Pig Isn’t Dirty at All",
+  "picture_dir": "../images/book_27",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Rosetta Banana was new at Meadow School. She was a plump little pig with elegant manners, like all little pigs who love to look their best. She hoped to make friends right away. But a week went by and still nobody spoke to her.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Her classmates often gathered in a little circle. Whenever she came near, they’d whisper and glance sideways at her. Sometimes she caught a few words. “Look at her! She’s filthy and she stinks!” “Yeah! Why don’t they call her Rosetta Dirtyface?”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Rosetta couldn’t bear being called dirty! She wanted to run away from school. She’d always been a gentle little pig, but she was about to become a very angry one! “I’m not dirty!” she cried. “Come and sniff! I smell of bananas, mimosa, camellias and magnolias. How could I stink?” “Oh, sure!” sneered Caesar the duck. “Rosetta Banana plus mimosa plus whatever else must smell worse than a skunk!”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "anger+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 4,
+      "text": "That was too much! Rosetta ran off sobbing. Woolly, the lamb with the big curls, had seen it all from a distance. He hurried over to comfort her. “Don’t be sad,” he said softly. “Caesar’s a bit silly. He just loves stirring up trouble!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "anger-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 5,
+      "text": "At last Rosetta smiled. What a sweet lamb! “Do you think I smell bad?” she asked hesitantly. Woolly twitched his little nose and sniffed. “Not at all! You smell so much like a banana I could take a bite!” The two new friends tumbled about, laughing.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Suddenly Woolly stopped laughing. “What’s that brown mark on your neck?” “Probably mud,” said Rosetta, as if nothing could be more natural. “Mud?” Woolly was stunned. “Yes! I take a mud bath every day. I must have forgotten to rinse my neck!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Woolly made a face. He longed to yell, “Yuck!” But Rosetta explained that her bath mud wasn’t dirty at all. She mixed in all sorts of magical scents. Rose petals, lavender, mint leaves and more. Mixed with those lovely things, the mud made her skin soft, smooth and rosy pink.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Suddenly one of Woolly’s curls gave a twirl. He’d had a wonderful idea! “Why don’t you throw a mud party and invite the whole class? Then they’ll see mud isn’t dirty at all!” Rosetta loved the idea. Her new friend was a genius!",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 9,
+      "text": "With great care Rosetta prepared… a mud bath. She scattered sweet-smelling petals into the mud. But she was a little worried. “What if nobody comes?” Luckily Mom was there to give her a hug.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 10,
+      "text": "As soon as Mom let go, Rosetta spotted a few little curls in the doorway. “They’re here! They’re here!” she cried, jumping for joy.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 11,
+      "text": "The whole class had come! All her worries vanished. Rosetta showed her friends how to prepare a mud bath, Rosetta Banana style.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 12,
+      "text": "“I love adding jasmine. It smells wonderful. I like mint too. It’s cool and refreshing and wakes me right up. Today I even added citron!” “What’s citron?” asked Caesar. “A citrus fruit a lot like a lemon! Here, smell it. Isn’t it lovely?”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Caesar nodded. Rosetta’s mom gave the signal to jump into the tub. At first they hesitated. Then one after another they plunged into the warm, fragrant, steaming mud. Every single one of them had a marvelous time! All right, it did look a little gross. But what fun!",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 14,
+      "text": "When everyone had scrubbed all over with mud, Mom brought a big basin of warm water for rinsing. She winked at Rosetta. “Make sure you rinse properly this time!” Once they’d all washed and dried, they were amazed. They smelled wonderful and their skin was softer than cotton.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 15,
+      "text": "Woolly couldn’t believe his curls. Caesar was speechless. He couldn’t find a single excuse to stir up trouble. “Bathing like a pig is so relaxing!” sighed Woolly. Everyone laughed. The grayish-white lamb was now pale pink. Caesar’s feathers shone brighter than a mirror. And Rosetta, apart from a tiny brown dab of mud on one ear, was so pink and fluffy we could have called her Rosetta Cotton Candy!",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "surprise+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "What a lovely afternoon! At last her friends understood that Rosetta Banana might be a pig, but she wasn’t dirty at all. She was the queen of scented mud baths and such fun to be with! No time to think about that now, though. A delicious chocolate cake was waiting in the kitchen, Rosetta Banana style!",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 4,
+      "end_page": 5,
+      "intent": "soothing"
+    },
+    {
+      "start_page": 6,
+      "end_page": 8,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 9,
+      "end_page": 14,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 15,
+      "end_page": 16,
+      "intent": "educational inspiration"
+    }
+  ]
+}

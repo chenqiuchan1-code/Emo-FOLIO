@@ -1,0 +1,250 @@
+{
+  "book_id": "book_30",
+  "title": "Little Panda Finds a Friend",
+  "picture_dir": "../images/book_30",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Once upon a time, in a forest far, far away, lived a tiny panda named Lili. His fur was soft and snowy white with patches of black, as if he’d dipped his paws in ink and rubbed them around his eyes and over his ears.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Lili was happy today. He was setting off on vacation with Mom and Dad! How lovely to breathe the fresh air and pick bamboo sparkling with dew. Absolutely delicious!",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Walking in the forest with Dad, Lili spotted a brown “panda” by a cave. “What a funny-looking panda!” he exclaimed. “That’s a brown bear,” Dad explained. Lili gave the little bear a beaming smile, but the bear turned away without a word. “He’s not friendly at all!” pouted Lili.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "anger",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "As the days went by, Lili grew sadder. He kept thinking of the little brown bear and longing to play with him. But every time Lili waved or made a funny face, the bear ignored him as if he were invisible. “I must be too ugly,” sighed Lili. “He ignores me because I don’t have lovely brown fur like his.”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "One morning at breakfast Lili had a brilliant idea! When Mom and Dad were away, he secretly sprinkled a whole big box of chocolate powder over himself. “Achoo!” The powder tickled his nose and he gave an enormous sneeze.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Lili looked in the mirror. He was the very image of the little brown bear! He was thrilled. All he had to do now was cover his black eye patches and ears!",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Lili ran to the cave. The brown bears were fast asleep, snoring contentedly. Only the littlest cub was awake, playing by himself in a corner. Lili’s heart pounded, but he plucked up the courage to go right up to him. The cub looked surprised, then smiled. “Hello! Where are you from? How come I’ve never seen you before?” “I’m Lili… um… I just moved here. Can I play with you?”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“Of course!” said the delighted cub. “My name’s Gris. How about a swim in the lake?” Lili would have loved a swim, but what if the water washed off the chocolate? “I like blindman’s buff better. Let’s play that!” Gris happily agreed.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "But when Lili took off the blindfold, he rubbed away some chocolate powder. “Hey! Why is it black around your eyes?” asked Gris in surprise. Lili scratched his head. “Oh… I… I bumped into something,” he stammered.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Gris wasn’t finished. “And there’s a white patch on your head!” Luckily his mom appeared just then, carrying ice cream. “Eat up, you two, before it melts!”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Mmm! The ice cream was delicious. Lili licked his paws, unwilling to waste a drop. “Lili, why have your paws turned black?” asked Gris curiously. “Because… because… I got them dirty!” Lili stammered. He knew he’d told too many lies already. He quickly changed the subject. “Let’s play some more!” They played till dark, so busy they never heard Lili’s mom calling. They didn’t hear the thunder rumbling either.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Suddenly the wind howled and the rain poured down. The two cubs dashed into the cave. All the chocolate powder had washed off.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 13,
+      "text": "At last Gris saw what Lili really looked like! “You’re a panda!” Lili was too ashamed to speak. “But why did you dress up as a brown bear?” “I wanted to play with you, but you always ignored me. I thought it was because I looked different.” “Oh, no!” laughed Gris. “Brown bears have terrible eyesight. You have to come right up close before I can see you!”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "surprise+",
+          "calmness-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 14,
+      "text": "What a relief! Then Lili finally spotted his mom searching anxiously for him. Only now did he realize how worried she must be. “I’d better go home,” he said nervously. “You’re… you’re not mad at me, are you?” “Of course not! How could I be? You’re a panda and we’re still good friends!”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "surprise-"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "From then on Gris the little brown bear and Lili the little panda were the best friends in the world. They looked different, but they were inseparable!",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "soothing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 4,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 5,
+      "end_page": 6,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 7,
+      "end_page": 11,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 12,
+      "end_page": 15,
+      "intent": "soothing"
+    }
+  ]
+}

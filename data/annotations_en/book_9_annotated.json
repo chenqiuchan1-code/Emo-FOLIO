@@ -1,0 +1,359 @@
+{
+  "book_id": "book_9",
+  "title": "I Really Am Good at Something!",
+  "picture_dir": "../images/book_9",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Adi was wonderful at drawing and could solve all sorts of riddles. Everyone said he was the best. Adi thought so too. “Who’s better than me?” he asked Momo proudly. “I can do anything!”",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“Can you fly way up high like a bird?” asked Momo. “Or even just float in the sky like a cloud?”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "“Easy!” Adi spread his arms and flapped them up and down. But no matter how hard he flapped, he couldn’t get off the ground.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "anger",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity-"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 4,
+      "text": "“Never mind,” he thought. “I’m the best. I’m sure I can fly.” He thought and thought.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“Got it! I’ll make wings out of feathers. Then I can fly!” What a splendid idea! He set to work at once, hunting everywhere for feathers.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Sometimes he even tried to sneak up and pluck a few!",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Little by little his bag filled up. At last he had enough feathers for a pair of wings!",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Adi glued the colorful feathers together. Look! His wings were ready. Weren’t they beautiful?",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 9,
+      "text": "Wearing his wings, Adi rushed over to Momo. “I’ve got wings! Now I can fly!” “Really?” Momo scratched his head. He wasn’t so sure.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Still, Momo wanted to see for himself. Off they went to a little grassy hill.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Adi marched proudly to the top, flapped like a bird and took a mighty leap. He was flying! He really was!",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Just as he was feeling very pleased with himself, something strange happened. Down he went like a stone, down, down, down…",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness",
+          "anger"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 13,
+      "text": "He was about to hit the ground when a flock of birds swooped in to help. Thanks to them, Adi landed safely.",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "sadness",
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“Oh dear…” Adi sat on the ground and sighed. He couldn’t understand it. “Everyone says I’m the best. Why can’t I fly?” A sadder sigh came from the tree. It was an eagle. “Why are you sighing?” “I’ve lost my feathers. I can’t fly anymore. I’d love to fly just once more!”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“Adi, can’t you think of a way to help?” Momo asked hopefully. “I can’t do anything. I can’t help.” Adi felt so discouraged. He didn’t think he was the best anymore.",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 16,
+      "text": "But when he saw how disappointed the eagle looked, he felt sorry for it. He thought quietly for a while… and at last he had an idea.",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "sadness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 17,
+      "text": "Adi fetched the leftover feathers and tucked them into the eagle’s wings one by one.",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 18,
+      "text": "Before long the eagle had two beautiful wings again. “I can fly!” the eagle cried in delight. “Adi, would you like to fly with me?”",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 19,
+      "text": "“But I… I can’t fly,” Adi said shyly. “How about riding on my back?” the eagle offered warmly.",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 20,
+      "text": "Up they flew together! Higher and higher, higher and higher…",
+      "image": "20.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 21,
+      "text": "They flew right into the clouds. As fluffy white clouds drifted past, Adi thought happily, “I can’t fly by myself, but I helped the eagle fly. I really am good at something!”",
+      "image": "21.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 2,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 3,
+      "end_page": 11,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 12,
+      "end_page": 15,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 16,
+      "end_page": 21,
+      "intent": "educational inspiration"
+    }
+  ]
+}

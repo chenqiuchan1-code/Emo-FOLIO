@@ -1,0 +1,92 @@
+{
+  "book_id": "book_2",
+  "title": "A New Cuckoo Comes to Visit",
+  "picture_dir": "../images/book_2",
+  "pages": [
+    {
+      "page": 1,
+      "text": "A cuckoo lived in the big tree outside the window. Xiaomi watched it every day.",
+      "image": "1.png"
+    },
+    {
+      "page": 2,
+      "text": "In the morning Xiaomi tossed out bits of bread. The cuckoo sang, “Cuckoo! Cuckoo!”",
+      "image": "2.png"
+    },
+    {
+      "page": 3,
+      "text": "This morning it was very quiet. Xiaomi pushed open the window and saw the cuckoo lying on the ground.",
+      "image": "3.png"
+    },
+    {
+      "page": 4,
+      "text": "Xiaomi ran to the tree. “Wake up, Cuckoo!” The cuckoo didn’t move.",
+      "image": "4.png"
+    },
+    {
+      "page": 5,
+      "text": "She gently cupped the bird in her hands. It didn’t flap its wings or open its eyes.",
+      "image": "5.png"
+    },
+    {
+      "page": 6,
+      "text": "Mom came over and looked closely. “Sweetheart, the cuckoo was very old. It died…” “Mom, what does ‘died’ mean? It was fine yesterday. I don’t want it to die!”",
+      "image": "6.png"
+    },
+    {
+      "page": 7,
+      "text": "“Look at the leaves, sweetheart. Yesterday they were still on the tree. Today they’ve fallen. All living things grow old and one day they leave this world.”",
+      "image": "7.png"
+    },
+    {
+      "page": 8,
+      "text": "“But Mom, the leaves grow back in spring. If we plant the cuckoo in the ground, will it grow back too?” “Why don’t we try?”",
+      "image": "8.png"
+    },
+    {
+      "page": 9,
+      "text": "Mom found a pretty little box and gently laid the cuckoo inside.",
+      "image": "9.png"
+    },
+    {
+      "page": 10,
+      "text": "Xiaomi buried the box under the tree and laid a few yellow leaves beside it. “See you in the spring, Cuckoo.”",
+      "image": "10.png"
+    },
+    {
+      "page": 11,
+      "text": "Winter came. All the leaves fell and the birds flew away. Xiaomi missed her cuckoo more than ever.",
+      "image": "11.png"
+    },
+    {
+      "page": 12,
+      "text": "Slowly the snow melted. Spring came and the leaves turned green. One morning a song rang out. “Cuckoo!”",
+      "image": "12.png"
+    },
+    {
+      "page": 13,
+      "text": "…It wasn’t her cuckoo! Xiaomi went to find Mom. “The leaves have all grown back. When will my cuckoo come home?”",
+      "image": "13.png"
+    },
+    {
+      "page": 14,
+      "text": "Mom held Xiaomi close. “Sweetheart,” she said softly, “the old cuckoo won’t come back. Every leaf in spring is a new leaf. This is a new cuckoo too. It will keep you company every day.”",
+      "image": "14.png"
+    },
+    {
+      "page": 15,
+      "text": "Xiaomi looked up. There was the new cuckoo on a branch, singing merrily. “Cuckoo, cuckoo! Cuckoo, cuckoo…”",
+      "image": "15.png"
+    },
+    {
+      "page": 16,
+      "text": "The new cuckoo came again the next morning, and the next, and the next. Little by little, Xiaomi discovered that it sang just as sweetly as the old cuckoo.",
+      "image": "16.png"
+    },
+    {
+      "page": 17,
+      "text": "She grew fond of the new bird. “Cuckoo, Cuckoo, come try some of my breadcrumbs too!”",
+      "image": "17.png"
+    }
+  ]
+}

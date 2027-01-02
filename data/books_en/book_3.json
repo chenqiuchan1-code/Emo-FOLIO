@@ -1,0 +1,112 @@
+{
+  "book_id": "book_3",
+  "title": "I’m Growing Up",
+  "picture_dir": "../images/book_3",
+  "pages": [
+    {
+      "page": 1,
+      "text": "“Daddy, wake up! Have I already grown up so I can catch fish?” “Yes, sweetheart. Today, Daddy will teach you how to catch fish.”",
+      "image": "1.png"
+    },
+    {
+      "page": 2,
+      "text": "“We need to get some food first. I’ll pick some fruits for you.” “I’ll pick them, Dad!” “Sweetie, be careful!”",
+      "image": "2.png"
+    },
+    {
+      "page": 3,
+      "text": "“Dear baby, a big bear uses its eyes to look carefully. Thorns in the bushes and a hedgehog are definitely different.”",
+      "image": "3.png"
+    },
+    {
+      "page": 4,
+      "text": "“I know a special place, just past the mountains there’s a lake, and the lake has lots of fish!” “I’m great at climbing mountains! I’ll go ahead!” “Stay still, little one!”",
+      "image": "4.png"
+    },
+    {
+      "page": 5,
+      "text": "“Dear baby, a big bear should first learn to think before taking action—best to stay away from eagles!”",
+      "image": "5.png"
+    },
+    {
+      "page": 6,
+      "text": "“Here’s a tunnel leading into the mountains—I’ll show you the way!” “I’m in front, I’m in front, Dad!” “Alright, sweetheart, you go ahead.”",
+      "image": "6.png"
+    },
+    {
+      "page": 7,
+      "text": "“Dad, be careful! They’ll jump right onto our faces!” “Dear, a big bear must learn to stay calm and face everything, finding his way even in the dark.”",
+      "image": "7.png"
+    },
+    {
+      "page": 8,
+      "text": "“Look at me! Dad!” “Baby! Danger!”",
+      "image": "8.png"
+    },
+    {
+      "page": 9,
+      "text": "“Dear, a big bear isn’t as nimble as a little squirrel. We should find another way across.”",
+      "image": "9.png"
+    },
+    {
+      "page": 10,
+      "text": "“Daddy, I’m tired. Let’s sit here and rest for a while.” “Oh, sweetheart, that won’t do. Did you not hear the soft crunching sounds in the grass over there?”",
+      "image": "10.png"
+    },
+    {
+      "page": 11,
+      "text": "“A big bear learns to listen with his ears. Did you hear a group of buffalo coming over?”",
+      "image": "11.png"
+    },
+    {
+      "page": 12,
+      "text": "“Daddy, look, I hid really well, don’t you think?” “Too late, sweetheart, the tiger has already spotted us. I have to drive him away.” “I’ll do it, Daddy, I can also make a really loud noise to drive him away.” “Alright, shout as loud as you can!”",
+      "image": "12.png"
+    },
+    {
+      "page": 13,
+      "text": "“Grrr…!” Little Bear roared. “Grrr… ROAR!” Daddy Bear roared. “Great job, sweetheart!”",
+      "image": "13.png"
+    },
+    {
+      "page": 14,
+      "text": "“Daddy, look! The honeycomb! We’ll have a delicious meal!” “Sweetie, smell it!”",
+      "image": "14.png"
+    },
+    {
+      "page": 15,
+      "text": "“Dear, a big bear learns to use his nose to smell. That’s not a bee’s nest—it’s a wasp’s. They’re angry now.”",
+      "image": "15.png"
+    },
+    {
+      "page": 16,
+      "text": "“Here we are, sweetheart. Let’s fish right here. I’ll catch one for you first.” “Let me, let me! I’m a big bear now!”",
+      "image": "16.png"
+    },
+    {
+      "page": 17,
+      "text": "“There’s a fish here! I’m going to catch it and bring it back!”",
+      "image": "17.png"
+    },
+    {
+      "page": 18,
+      "text": "Daddy Bear was thinking, should he go and help Little Bear? “Daddy, what should I do?”",
+      "image": "18.png"
+    },
+    {
+      "page": 19,
+      "text": "“Baby, come over! A big bear learns to swim with his paws.”",
+      "image": "19.png"
+    },
+    {
+      "page": 20,
+      "text": "“Look, Dad! I can swim now, and I caught a fish all by myself!”",
+      "image": "20.png"
+    },
+    {
+      "page": 21,
+      "text": "“I’m big now, right, Dad?” “Hmm, my little one has really grown up!”",
+      "image": "21.png"
+    }
+  ]
+}

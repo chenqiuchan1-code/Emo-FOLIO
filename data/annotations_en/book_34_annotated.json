@@ -1,0 +1,253 @@
+{
+  "book_id": "book_34",
+  "title": "Little Cow’s Trouble",
+  "picture_dir": "../images/book_34",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Meet Imelda, a little cow from Normandy with black spots all over her white coat. She lived peacefully on a lovely farm. Her milk was delicious and everybody liked her. But one thing troubled Imelda. She didn’t like her black spots.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "That morning, as usual, Imelda stepped shyly out of the dairy barn. She met her good friend Nomi the mouse. “How are you today, Imelda?” “Oh, same as always,” sighed the little cow. “I’m covered in black spots and I hate them! Lucky Mélusie doesn’t have a single spot. She’s so beautiful!” Mélusie was a Limousin cow on the next farm. Her coat was a lovely deep brown, without a spot!",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Nomi hated seeing her friend unhappy. She tried everything to change Imelda’s mind, but nothing helped. Imelda trudged off toward the pasture. Now Nomi felt sad too.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "sadness="
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Suddenly Imelda began rolling in a mud puddle. What a sight! “Imelda, what’s gotten into you?” asked Edmond the piglet. “Have you gone mad?” Covered in mud, Imelda replied, “I hate my black spots and they’re everywhere. Mélusie’s coat is all one color. It’s beautiful!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [
+          "sadness+",
+          "anger+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“It’s pigs who roll in mud. You’re a cow!” Edmond reminded her. “You look brown like Mélusie now,” put in Augustin the rabbit, “but you’re dripping mud everywhere. Yuck!” “With mud all over your udder, what will your milk taste like?” added Jeannot the lamb. Sadly, Imelda walked away again.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 6,
+      "text": "On the way she met Pacha the kitten. Pacha was an artist who spent all day dreaming. But whenever he picked up a paintbrush, he painted the most marvelous pictures. Every animal on the farm knew him.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "Suddenly Imelda had an idea! “Pacha, will you do me a favor?” she asked. “I want to be beautiful. Could you paint some lovely patterns on me? Please?” Pacha thought it was a splendid idea and got out his brushes.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 8,
+      "text": "At once the farm animals started chattering again. What a ridiculous idea! “A cow covered in paint! That’s crazy!” honked the goose. “We’re on a farm, not in a circus! We must keep up appearances!” said Marie-Laure the hen.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“Your spots are beautiful, Imelda. You don’t need any decorations!” insisted Edmond. “But I’m black and white. No color at all. How dull!” protested Imelda. Jeannot and Augustin tried to reason with her. “Then we ought to complain too! Look, I’m all black!” said Jeannot. “And I’m all white!” said Augustin. Together they cried, “You’ve got both black and white. How lucky you are!”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Suddenly Nomi came running up, out of breath. She’d spent the whole day looking for a way to help. “Imelda, come quickly! I know who can help you!”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Nomi led Imelda to the next pasture to see Mélusie, the Limousin cow. “Hello, Imelda. Nomi told me what’s troubling you. I’d like to show you something. Once you’ve seen it, you won’t hate your spots anymore. I promise!” said Mélusie.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Mélusie brought out a big book. “Look! So many wonderful animals are black and white. Dalmatians, zebras, pandas, even lemurs!” Imelda was fascinated by these amazing discoveries.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“And you’re so lucky!” Mélusie went on. “I’d love to have spots myself! Look at that giraffe. Isn’t it gorgeous? And cheetahs, jaguars and leopards all have beautiful spots too!”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "Imelda thanked Mélusie from the bottom of her heart for showing her such wonders. She was beginning to see her own spots in a new light. Perhaps she really was beautiful just as she was, the way everyone said? This time she went happily back to her pasture.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "From that day on Imelda wore a smile every day and never worried about her spots again. “I love the way I look. Now I can enjoy life with my friends!”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 4,
+      "end_page": 5,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 6,
+      "end_page": 8,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 9,
+      "end_page": 11,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 12,
+      "end_page": 15,
+      "intent": "educational inspiration"
+    }
+  ]
+}

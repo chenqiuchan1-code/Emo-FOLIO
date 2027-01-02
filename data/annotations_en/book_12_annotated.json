@@ -1,0 +1,363 @@
+{
+  "book_id": "book_12",
+  "title": "I’m Sorry, My Friends",
+  "picture_dir": "../images/book_12",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Adi had a whole family of dear little ant friends. They lived under the big tree outside his house. He often visited them and brought them treats.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "He longed to hear them talk, but he couldn’t hear a thing. So he squatted beside them and pretended he could.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 3,
+      "text": "One day he was taking them some cake when a gust of wind dropped a hat at his feet. He picked it up. Two little ears grew out of the top!",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Adi had never seen a hat like it. He popped it on his head. Suddenly he heard an ant say, “Quick! Get everyone to help move this mountain of cake!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“Was that an ant talking?” Adi couldn’t believe his ears. He scratched his head so hard the hat fell off. The ants’ voices disappeared.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 6,
+      "text": "He put the hat back on. “That cake smells lovely!” “Let’s have a party tonight. What fun!” “It would be even better with some creamy ice cream!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 7,
+      "text": "“It’s true! I can hear the ants talking! What a magical hat!” Adi jumped for joy. But the ants soon cut the mountain into chunks and marched home singing.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "amusing"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Adi wanted to hear more. “If I bring them something else to eat, they’ll keep talking.”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 9,
+      "text": "He remembered the ice cream in the freezer and dashed home.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“Come and get your ice cream!” he called, out of breath. Not one ant came out.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 11,
+      "text": "He called patiently a few more times. Still no ants. “Have they started their party already?”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Clever Adi knew just what to do. He put a tiny bit of ice cream by the entrance. Sure enough, a few ants came running out.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Then out came more ants. Five, ten, fifteen… and still more came running!",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "surprise+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“I haven’t had any yet!” “Save some for me!” “Don’t eat it all! Remember our party!” called the latecomers. Adi was delighted to hear them.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“Don’t worry, there’s plenty!” Adi set the whole enormous ice cream right at the entrance.",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 16,
+      "text": "But little by little it melted and trickled into the nest. The frightened ants scattered in every direction.",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 17,
+      "text": "Worse still, the whole nest was soon under a sweet, sticky flood.",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "sadness+",
+          "surprise-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 18,
+      "text": "“What have I done? Their home’s flooded!” Adi quickly moved the rest of the ice cream away. At last the flood subsided.",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "sadness-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 19,
+      "text": "Adi breathed a sigh of relief. Then he heard angry voices. “Adi must have done it for fun!” “We’re so tiny we could drown!” “Let’s never be friends with him again…”",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 20,
+      "text": "Adi had only wanted to be kind. He’d never imagined he might hurt his friends. He felt so misunderstood and so sad that tears streamed down his cheeks.",
+      "image": "20.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 21,
+      "text": "“Next time I’ll think about what you need first.” But how could the ants understand him?",
+      "image": "21.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 22,
+      "text": "Anxious to explain, he ran home and made lots of tiny hats out of the big magic one. He wanted to tell the ants, “I’m sorry, my friends!”",
+      "image": "22.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "sadness="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 23,
+      "text": "The ants put on their little hats. At last they understood Adi’s apology. “It’s all right, Adi!” The little hats nodded up and down, and Adi smiled too.",
+      "image": "23.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 1,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 2,
+      "end_page": 7,
+      "intent": "amusing"
+    },
+    {
+      "start_page": 8,
+      "end_page": 15,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 16,
+      "end_page": 20,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 21,
+      "end_page": 23,
+      "intent": "educational inspiration"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "book_id": "book_4",
+  "title": "I’m Not Afraid to Sleep Alone Anymore",
+  "picture_dir": "../images/book_4",
+  "pages": [
+    {
+      "page": 1,
+      "text": "It was dark. It was time for Emily to go to bed.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "She ran like the wind into her bedroom, jumped onto the bed, and tumbled into bed.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "fear",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 3,
+      "text": "She pulled the blanket up hard, all the way to her chin, and then pulled it straight and flat, with not a single crease.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Then she slowly and carefully reached her arms into the bed, showing only her tiny nose and big black eyes.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 5,
+      "text": "Emily stared at the ceiling, not blinking a single time, waiting. Soon, all sorts of “what-ifs” popped out from under her bed.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "fear"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Before Emily could finish one what-if, another popped up. She clutched her blanket and tucked even her toes underneath.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+",
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "“What if a big rhinoceros burst out of the closet and pulled my blanket off? What if I caught a cold and got sick?”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“What if tomorrow morning I wake up and I’ve become a princess, all alone in a faraway country?”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“What if, when I’m sleeping, my eyebrows fall off and flap their wings and fly away? What should I do then?”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“What if I became a famous singer and had lots and lots of money, then lost every penny? What would I do?”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 11,
+      "text": "“What if a lizard suddenly crawled out from under the bed and licked my face? What would I do then?”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Emily looks around. She sees a little rabbit sitting quietly in the corner on a rocking chair. Emily sees the moon lamp just as usual, smiling at her. The teapot sits still on the pink little table. She sees the tall tower of blocks and her favorite teddy bear. She sees her ballet dress and ballet shoes peeking out from under the closet door. At the half-open window, the white curtains gently sway in the breeze.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“What if I stretch my arms, just like a little bunny snuggled in my blanket, and see what happens?”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“What if I went to the place I’d most like to go, like the beach, and built a castle out of sand? What would happen then?”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“What if I tucked my teddy bear in and said, ‘See you tomorrow’?”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 16,
+      "text": "“What if I take a slow breath and feel like I’m touching the ceiling, then slowly breathe out and sink back down to the ground? What if I just close my eyes now and go to sleep?”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness+",
+          "curiosity="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 17,
+      "text": "Emily closed her eyes and fell asleep sweetly.",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 4,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 5,
+      "end_page": 11,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 12,
+      "end_page": 17,
+      "intent": "soothing"
+    }
+  ]
+}

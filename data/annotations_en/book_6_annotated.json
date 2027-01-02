@@ -1,0 +1,264 @@
+{
+  "book_id": "book_6",
+  "title": "The Superhero Snail",
+  "picture_dir": "../images/book_6",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Berlingo was a tiny snail who longed to grow big and strong. Being a snail, he couldn’t even reach the lowest leaf of a poppy. His aunt in Burgundy often told him, “You’re a little genius!” So he put his mind to work. He would change life for little creatures everywhere.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "“There must be a way for snails to reach the poppies too!” Berlingo proudly announced. “Whatever for?” asked Grandpa Gris. “I’m tired of being tiny!” cried Berlingo. “I want to see the world up above the flowers!”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Grandpa Gris had far too much to do to listen to Berlingo’s daydreams. Still, he found time to fetch a fascinating book from his very own library. It told all about flowers and birds of every kind. The little snail was hooked.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Suddenly Berlingo jumped up and spun round in the air with excitement. “I’ve got it! I’ll make a pair of wings and fly like a bird. Then I can see what’s inside a poppy!”",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity-"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 5,
+      "text": "He slipped a big basket over his shell and set off to collect feathers. He found so many under the birds’ nests that his basket was soon full. Berlingo was delighted!",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Back under his favorite carnation, he carefully glued the feathers together. Big ones on top, little ones underneath. Would you believe it? Berlingo had made a pair of wings!",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 7,
+      "text": "There was still work to do, but Berlingo had thought of everything. With Grandpa’s belt he fastened a wing to each side of his shell. “Now all I need to do,” he said happily, “is stand somewhere breezy and wait for a good strong gust!”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Before the words were out of his mouth, the wind came. Up went Berlingo! “Out of the way!” cried the insects. “Flying snail coming through!” Only once he was in the air did Berlingo remember what he’d forgotten. How was he going to steer? Who knew where he’d end up? He couldn’t stop. The wind spun him round and round until he was dizzy.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "joy",
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“Look out!” he shouted suddenly. “I can’t stop!” He was hurtling straight at a poppy. All he could do was tuck in his feelers. CLANG! He landed right in the middle of the big red flower.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“Phew! That was close!” panted Berlingo, lying in a heap of feathers.",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "But the poppy belonged to a hairy spider called Bigfoot, and she wasn’t pleased to have a visitor. His feathers were stuck all over her brand-new web. “This isn’t a henhouse!” she shrieked. “And you’re no flying insect! Still, I wonder how you’d taste?”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "anger",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Bigfoot licked her lips and tied a napkin around her neck. She’d never tasted a flying snail. What if it was the most delicious thing in the world?",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 13,
+      "text": "Berlingo was too scared to speak. This wasn’t at all how he’d imagined his first flight! There was no time to think. Before Bigfoot knew it, he ducked into his shell, rolled right off the poppy and went rolling, rolling, rolling…",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "fear-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 14,
+      "text": "At last he stopped, far from the big red flower and its enormous hairy spider. He was a little shaken, but very glad to be back on the ground. Here he felt perfectly safe. This was where he belonged.",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "All in all, being small wasn’t so bad. If he wanted to know what was inside a flower, he could read Grandpa Gris’s book. Why risk climbing up there? He might meet a hungry spider… and one of those could swallow a snail in a single gulp!",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 4,
+      "end_page": 7,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 8,
+      "end_page": 13,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 14,
+      "end_page": 15,
+      "intent": "educational inspiration"
+    }
+  ]
+}

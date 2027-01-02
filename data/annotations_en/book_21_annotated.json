@@ -1,0 +1,257 @@
+{
+  "book_id": "book_21",
+  "title": "The Little Lion Prince Who Wouldn’t Listen",
+  "picture_dir": "../images/book_21",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Leonardo lived on a beautiful, modern savanna. Everything ran smoothly and nobody had a care in the world. They had a castle, a supermarket, parking lots, a school, a movie theater and even a soccer field! Leonardo’s parents ruled the savanna. They were two kindly lions who looked after their beautiful land with love.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Little Prince Leonardo had an easy life. The young animals often brought him presents. His room was crammed with toys, wonderful books and video games. But none of them interested Leonardo. Every day he dreamed of going far away on an adventure.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 3,
+      "text": "The lion king was worried. “Adventures are much too dangerous. You’re only a child! Don’t take chances. When you’re bigger, Mom and I will take you traveling. We can even go for drives! Once you’re king, you can do as you please. For now you’re little and you must listen to us.”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Leonardo was terribly disappointed. He flew into a rage and took days to calm down. The king tried everything he could think of to get the little lion to behave, but Leonardo went on sulking.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "sadness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 5,
+      "text": "It was the same at school. Even his kind, patient teacher, Miss Giraffe, didn’t know what to do. Ask him to do one thing and he’d do another. Tell him to walk on the left and he’d walk on the right. Give him cards and he’d drop them and run for a balloon. When she started her lesson, Leonardo would sit there doing sums!",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "sadness="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 6,
+      "text": "Wherever he went, Leonardo wouldn’t listen to anyone. Nobody dared punish a prince. The king and queen were too busy to discipline him themselves, so they asked the little frog attendants to have a word with him.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 7,
+      "text": "“Your Highness, so sorry to disturb you. Most noble prince… might you be so very kind as to be a little nicer to us… perhaps? We wouldn’t dream of offending you, but… you do see what we mean, don’t you, Your Highness?”",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 8,
+      "text": "“What’s all that croaking? I don’t understand a word! But I know I’ll never do as I’m told. Not by you, not by anybody! I won’t, I won’t, I WON’T! Now get out. That’s an order!” “But… but…” stammered the frogs. “No buts! I said OUT!” roared Leonardo.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "fear",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "In a fury, Leonardo threw everything he could lay his paws on. A stack of plates, a candlestick, a stool, sneakers… out they went! He slammed the door and locked himself in. Pacing up and down with a scowl, he hatched a plan to defy his parents…",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "anger="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“There’s only one thing for it,” he muttered. “I’ll run away. I’ll go so far away nobody will ever find me. They’ll all worry about me, and I won’t even call! Then when I’ve had enough, I’ll come home. Everyone will sing and dance to welcome me back!”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "anger"
+        ],
+        "prev_trend_marks": [
+          "anger-",
+          "calmness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "No sooner said than done! Leonardo packed just the essentials. A few little cakes, several pairs of socks, an electric train, toothpaste, screws, sunglasses, a beach blanket and a record by his favorite singer, Johnny Tiger. “Ha ha! Goodbye, everybody! I’m off! Adventure awaits!”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Leonardo sneaked out of the palace and off the savanna without either parent noticing. He walked and walked for hours, then stopped at a clearing to rest his tired paws. How happy he was! Nobody to boss him around or nag him. Only… he did feel a tiny bit lonely.",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "sadness",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy-"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 13,
+      "text": "It grew dark. The wind blew colder and sharper. Suddenly, BANG! A second later another bang, then another. Closer and closer! “Help! Help! Hunters! They’re shooting! They’re coming closer! Mom! Dad! Help!” Leonardo ran, screaming.",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "sadness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 14,
+      "text": "But he was too far from home for anyone to hear. He ran for his life, hot tears streaming down his cheeks. How he wished he hadn’t been so stubborn! Suddenly he heard a familiar roar. Dad had followed his tracks and found him. And he’d brought plenty of help!",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 15,
+      "text": "Led by the king and queen, the soldiers chased the hunters away. The animals had won! Leonardo was safe! He was deeply ashamed of running away. “I’m sorry. From now on I won’t be so stubborn. I’ll be the best little prince ever.” Everyone clapped for him. Let the party begin!",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "soothing"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 3,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 4,
+      "end_page": 10,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 11,
+      "end_page": 13,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 14,
+      "end_page": 15,
+      "intent": "soothing"
+    }
+  ]
+}

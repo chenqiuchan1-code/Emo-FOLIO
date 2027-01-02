@@ -1,0 +1,291 @@
+{
+  "book_id": "book_23",
+  "title": "Best Friends",
+  "picture_dir": "../images/book_23",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Toodles the turkey wanted a best friend. She had plenty of playmates and a full calendar. “I’m so popular! On Wednesdays I make cheese with Cassie the cow. On Thursdays I throw a party with Omo the owl. On Fridays I take midnight walks with Popo the bat.” And then there was Banban the barn cat!",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Everyone thought Toodles was special, the best of all, but that didn’t help. There was no best friend, and she felt lonely.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "conveying information"
+      }
+    },
+    {
+      "page": 3,
+      "text": "However, one morning, things changed. That day, Toodles was looking for berries by the pond. Suddenly, a strange squawk came from a bird’s strange beak: “These berries look delicious!”",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "“Who are you?” Toodles asked. “Everyone calls me Teeny,” the bird replied, “because I’m very small. Just like you, I’m a turkey too. Just like you, I feel lonely.” “Who said I’m lonely? I have so many friends.” The two of them stared straight into each other’s eyes.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“You’re not a turkey,” Toodles said. “I am! I am! I’m a turkey just like you.” Toodles furrowed her brow. Teeny stood there and nodded.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "anger",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“Can we meet again tomorrow?” said Teeny. “I want to bring you some chestnuts. I was going to save them until my birthday.” “I really like chestnuts,” said Toodles. “Okay, see you tomorrow!” “See you tomorrow, Toodles,” said Teeny. Toodles waved and ran off.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "That night, Toodles slept so soundly and sweetly, her heart felt like it was blooming with joy. She knew, deep down, that she had finally found her best friend.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 8,
+      "text": "All summer long, Toodles and Teeny met by the pond, eating berries and nuts together. They took long afternoon naps on the hillside. They told some silly stories.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 9,
+      "text": "Sometimes they say nothing at all, and other times they talk about everything.",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy=",
+          "calmness+"
+        ],
+        "intent_tag": "soothing"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“It’s no fun without Toodles!” The farm animals wondered where she was all day. Why didn’t she play with them anymore? “I hear she has a new friend.” “We miss Toodles!”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "They walked to the pond. Toodles and Teeny were fast asleep on their backs with their feet in the air! The animals laughed. Toodles woke up. “Go on, Toodles, play with your new friend!” they called. “We don’t miss you. We don’t even care!”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "anger",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Toodles felt hurt. “I’m sorry, Toodles,” said Teeny, “you should go home right now!” “I can’t leave you, Teeny. You’re my best friend! Do you know what that means? When you’re hurt, your best friend will cry with you. When you’re sad, your best friend will give you a hug. When you don’t have courage, your best friend will hold your hand. Your best friend will tell everyone how special you are. When you need them, your best friend is always right there beside you.”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "sadness",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "surprise="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“We are the best friends!” said Teeny. “But don’t you miss your friends too?” “I miss them,” said Toodles. “I really miss them.” “Maybe we should go talk to your friends.” said Teeny. “What if they tease us again?” asked Toodles, sounding very afraid. “You know what to say,” replied Teeny. “You’re their best friend. I believe in you.”",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "fear"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "Toodles and Teeny went back to the farm. All the animals turned their backs. “Hi, everyone! I’m back,” said Toodles. “Meet my new friend Teeny. She’s funny, sweet and kind.” “La la la, I can’t hear a thing.” “Did you hear something?”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "surprise",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "“What does this have to do with us?” said the barn cat Banban loudly. “All summer long, you ignored us. You forgot us completely!” “I’m sorry,” said Toodles. “I didn’t mean to. I didn’t want to. This is the first time I’ve had a best friend.”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "calmness-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Then, Teeny stepped forward. “I know this is wrong and it makes you feel ignored. But Toodles really loves you all. She told me so many stories about each of you. For example, Banban—once you jumped into a paint bucket, and when you got out, you were red from head to toe! Then you rolled around on the grass, and you stained all the green grass red!”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 17,
+      "text": "“We remember that! That was so funny! What else did Toodles tell you about us?” They all came over, listening and laughing. They forgot about the hurt. They understood that Toodles still loved them. They were still her best friends. Soon, it got dark, and Teeny had to go home. “Come back tomorrow!” said Cow Cassie. “Your home is our home!” said Bat Popo. “Forever best friends!” said Goat Huanhuan. “Toodles was right,” said Barn Cat Banban. “She was absolutely right. When she found you, she found a true best friend.”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 2,
+      "intent": "conveying information"
+    },
+    {
+      "start_page": 3,
+      "end_page": 6,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 7,
+      "end_page": 9,
+      "intent": "soothing"
+    },
+    {
+      "start_page": 10,
+      "end_page": 11,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 12,
+      "end_page": 15,
+      "intent": "educational inspiration"
+    },
+    {
+      "start_page": 16,
+      "end_page": 17,
+      "intent": "encouraging"
+    }
+  ]
+}

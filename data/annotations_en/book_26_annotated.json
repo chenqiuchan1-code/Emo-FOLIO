@@ -1,0 +1,368 @@
+{
+  "book_id": "book_26",
+  "title": "Chouquette the Daydreamer",
+  "picture_dir": "../images/book_26",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Vacation was finally over. Hooray for school! Chouquette the little caterpillar was off to magic school in the hollow of the old oak in the heart of the forest.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Thrilled, she stuffed her new schoolbag full, trying not to forget a thing. “Stardust, a few rose petals and a big snake fang… I think that’s everything!”",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Oh dear! On the first day back, the road to school was terribly crowded. Luckily, like a real fairy, Chouquette could now turn into a butterfly whenever she pleased!",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "All she had to do was sing her magic song. “Do, re, mi, fa, so! Count to three and off we go! One, two, three!” Poof! Chouquette became a little butterfly and took flight!",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "A breeze blew. Looking up at the clouds, Chouquette began to daydream. That one looked like a witch. She could even see a hooked nose and a pointy hat… Oh! That gray one looked like a big bear! His nose was getting longer… Now he looked like a wolf. How scary!",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 6,
+      "text": "So busy dreaming in midair was Chouquette that she flew smack into a big fly. The drone bee directing traffic blew his whistle and rushed over. “Haven’t you got school this morning?” he bellowed. “Good heavens, what a daydreamer you are!”",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "anger",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 7,
+      "text": "A little ashamed, Chouquette sped off toward the old oak that housed her school.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "surprise="
+        ],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Before going into the classroom, she turned back into a caterpillar and knocked timidly on the door.",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "fear=",
+          "calmness-"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 9,
+      "text": "“You’re late, young lady!” said Miss Spider crossly. “Sit on that root in the front row and take out your little cauldron. We’re brewing a potion that changes the color of flowers…”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "anger",
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 10,
+      "text": "“Just do what I do,” whispered Lucy the firefly. “First stir everything with a fern stem. When the potion turns completely white, add a tiny piece of a colorful petal.”",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "curiosity="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 11,
+      "text": "Steam fogged up the little caterpillar’s glasses. She tried hard to concentrate.",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 12,
+      "text": "Suddenly a sunbeam came through the window and wrapped Chouquette in warmth. The lovely feeling reminded her of vacation. A dreamy smile spread across her face and off she went again. “There I am, windsurfing on a chestnut leaf in summer. How wonderful! The sun is stroking my back… But… but…”",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness="
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 13,
+      "text": "But while Chouquette thought she was still out on the lake, her potion began to boil and bubble! One enormous bubble quietly formed and rose from the cauldron. Suddenly, POP! It burst! Poor Chouquette was covered in potion from head to toe!",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“You might want to turn down the heat,” laughed Lucy. “Good heavens, what a daydreamer you are!”",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise",
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "surprise+"
+        ],
+        "intent_tag": "creating tension"
+      }
+    },
+    {
+      "page": 15,
+      "text": "At last the day at magic school was almost over! After all those mishaps, Chouquette could go home. Just outside the gate she saw Zabelle the ladybug turning mushrooms into little hedgehogs! “If you like,” said Zabelle, “I can teach you the magic dance that does this funny trick…”",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "Chouquette picked a big mushroom to practice on. Its red cap reminded her of… Santa Claus! And off she drifted again… “Dear Santa, this year I’d like a jar of gold dust to decorate my wings, a cuddly toy weevil, some princess jewelry and a few lettuce chocolates…”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 17,
+      "text": "Dreaming of all those presents, Chouquette danced and danced and forgot everything around her. Instead of turning into a hedgehog, the mushroom twisted and squirmed as if someone were tickling it. Then something strange happened. It sprouted two legs and two long ears and, in a flash, hopped away! “How did that happen?!” cried Zabelle, hardly believing her eyes. “Good heavens, what a daydreamer you are!”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 18,
+      "text": "The next morning Chouquette made up her mind. No more daydreaming! Besides, today’s outdoor lesson was fascinating. They were learning to shrink monsters. Chouquette concentrated hard, practiced on an old shoe and got it right the very first time!",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 19,
+      "text": "Then something terrible happened. A horrible, slimy toad sprang out! “Delicious! Yum, yum! Look at all these tasty little snacks!” he drooled. “Which shall I eat first?” As everyone scattered, screaming, the toad crept closer and closer to Chouquette.",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "fear",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 20,
+      "text": "Luckily, this time Chouquette had learned the spell by heart. Quickly she chanted, “By the power of the mighty rat, make this nasty monster tiny, just like that!”",
+      "image": "20.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "fear="
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 21,
+      "text": "In a single second the toad shrank and shrank and shrank… until he was no bigger than a gnat.",
+      "image": "21.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "calmness+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 22,
+      "text": "“Well done, my dear!” applauded Miss Spider. “Without you, we might all have ended up as the toad’s dinner!”",
+      "image": "22.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 23,
+      "text": "“Well,” said Chouquette proudly, “one thing’s for sure. From now on, I’ll never daydream again!”",
+      "image": "23.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "encouraging"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 7,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 8,
+      "end_page": 14,
+      "intent": "creating tension"
+    },
+    {
+      "start_page": 15,
+      "end_page": 18,
+      "intent": "educational inspiration"
+    },
+    {
+      "start_page": 19,
+      "end_page": 23,
+      "intent": "encouraging"
+    }
+  ]
+}

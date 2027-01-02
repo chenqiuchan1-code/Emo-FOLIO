@@ -1,0 +1,315 @@
+{
+  "book_id": "book_7",
+  "title": "I Really, Really Want a Bite!",
+  "picture_dir": "../images/book_7",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Buqi woke up longing for cherries. He gazed at Mom’s red button. “It looks just like a big red cherry. If only I could take a bite!” He smacked his lips, trying hard to remember how cherries tasted.",
+      "image": "1.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 2,
+      "text": "Plop! Something small landed on his head.",
+      "image": "2.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "anger",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 3,
+      "text": "Oh, bother! He’d almost remembered the taste, and now it was gone again.",
+      "image": "3.png",
+      "labels": {
+        "primary_emotion": "sadness",
+        "secondary_emotions": [
+          "anger",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 4,
+      "text": "Buqi looked down. It was a little red seed.",
+      "image": "4.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [],
+        "intent_tag": "arousing curiosity"
+      }
+    },
+    {
+      "page": 5,
+      "text": "“That’s a magic cherry seed. It has special powers,” said a parrot, flapping its wings.",
+      "image": "5.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 6,
+      "text": "“Really?” Buqi planted it in the soil. Wow! A shoot popped up almost at once.",
+      "image": "6.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy",
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 7,
+      "text": "In no time the shoot grew into a great big tree covered in pink and white blossoms.",
+      "image": "7.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "surprise"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "encouraging"
+      }
+    },
+    {
+      "page": 8,
+      "text": "Soon the branches were heavy with big green cherries! Buqi reached eagerly for one. Suddenly the tree spoke. “Pick that one and every cherry will disappear. Wait until it turns red and you can have the whole treeful.”",
+      "image": "8.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 9,
+      "text": "Buqi frowned and thought. He wanted one right now, but if he waited, he’d have a whole treeful! “I’ll wait, Grandpa Tree.” “Good boy. When the cherries turn red, your wish will come true.”",
+      "image": "9.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 10,
+      "text": "Buqi sat down to wait. The cherries glistened so beautifully in the sunlight. How he wanted a bite!",
+      "image": "10.png",
+      "labels": {
+        "primary_emotion": "calmness",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy-",
+          "calmness+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 11,
+      "text": "He covered his eyes and sang to himself. When the song ended, he peeked. The cherries were a tiny bit redder! “Wonderful,” he thought. “If I wait a little longer, they’ll be redder still.”",
+      "image": "11.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "calmness-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 12,
+      "text": "A breeze blew by. “What a lovely smell! I can smell the cherries!” Buqi swallowed hard. He really, really wanted a bite!",
+      "image": "12.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 13,
+      "text": "“There’s no harm in a sniff.” Buqi stood on tiptoe and took a great big sniff.",
+      "image": "13.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 14,
+      "text": "“Why aren’t they red yet?” Round and round the tree he went, stroking a cherry, then giving it a little squeeze. Oh, how he wanted a bite!",
+      "image": "14.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 15,
+      "text": "Buqi fixed his eyes on one cherry and reached out. Was he going to pick it?",
+      "image": "15.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "joy-",
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 16,
+      "text": "“They’ll be red all over very soon,” Grandpa Tree said slowly. “Can you wait just a little longer?”",
+      "image": "16.png",
+      "labels": {
+        "primary_emotion": "curiosity",
+        "secondary_emotions": [
+          "joy"
+        ],
+        "prev_trend_marks": [
+          "curiosity+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 17,
+      "text": "A little longer? Buqi had an idea! “By the time I count to ten, they’ll all be red.” He counted out loud. “One, two, three, four, five, six, seven, eight, nine, ten!”",
+      "image": "17.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+",
+          "curiosity-"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 18,
+      "text": "Look! Every last cherry was red. Buqi had done it! Grandpa Tree shook his head and red cherries rained down. “Good boy. They’re all yours.”",
+      "image": "18.png",
+      "labels": {
+        "primary_emotion": "surprise",
+        "secondary_emotions": [
+          "joy",
+          "curiosity"
+        ],
+        "prev_trend_marks": [
+          "joy+"
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    },
+    {
+      "page": 19,
+      "text": "Then Grandpa Tree turned back into a little red seed and flew away with the parrot. Off they went to find another child who could wait.",
+      "image": "19.png",
+      "labels": {
+        "primary_emotion": "joy",
+        "secondary_emotions": [
+          "calmness"
+        ],
+        "prev_trend_marks": [
+          "joy="
+        ],
+        "intent_tag": "educational inspiration"
+      }
+    }
+  ],
+  "intent_segments": [
+    {
+      "start_page": 1,
+      "end_page": 4,
+      "intent": "arousing curiosity"
+    },
+    {
+      "start_page": 5,
+      "end_page": 7,
+      "intent": "encouraging"
+    },
+    {
+      "start_page": 8,
+      "end_page": 19,
+      "intent": "educational inspiration"
+    }
+  ]
+}
